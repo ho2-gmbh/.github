@@ -2,14 +2,18 @@
 
 ## Welche Verbindung würdest du bauen?
 
-Wir sind HO₂ Systemberatung aus Hamburg. Wir verbinden SAP-Systeme mit der Welt drumherum und entwickeln Anwendungen auf der SAP BTP.
+Wir sind HO₂ Systemberatung aus Hamburg. 
+Wir verbinden SAP-Systeme mit der Welt drumherum und entwickeln Anwendungen auf der SAP BTP.
 
-**Stell dir vor:** Am Montag fängt eine neue Kollegin an. Ihr Profil ist in SAP SuccessFactors angelegt. Bis zum ersten Kaffee soll der Laptop bereitstehen, und im Intranet sollen die passenden Apps zu sehen sein. Wo steigst du ein?
+**Stell dir vor:** Am Montag fängt eine neue Kollegin an. Ihr Profil ist in SAP SuccessFactors angelegt. 
+Bis zum ersten Kaffee soll der Laptop bereitstehen, und im Intranet sollen die passenden Apps zu sehen sein. 
+Wo steigst du ein?
 
 <details>
 <summary>🟠 <b>Integration Suite:</b> Ich verbinde die Systeme.</summary>
 
-SuccessFactors meldet den Neuzugang. Wie kommt die Nachricht zuverlässig zu Identity Management, IT-Ticketsystem und ERP? Und was passiert, wenn eines davon gerade nicht antwortet? Queue, Retry oder gleich eventbasiert mit Advanced Event Mesh?
+SuccessFactors meldet den Neuzugang. Wie kommt die Nachricht zuverlässig zu Identity Management, IT-Ticketsystem und ERP? 
+Und was passiert, wenn eines davon gerade nicht antwortet? Queue, Retry oder gleich eventbasiert mit Advanced Event Mesh?
 
 </details>
 
