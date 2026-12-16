@@ -1,4 +1,4 @@
-[![HO₂ Systemberatung – Wo siehst du dich? Von SAP S/4HANA über die SAP BTP bis zu SaaS, Dolibarr und n8n.](./ecosystem.svg)](./ecosystem.svg)
+[![HO₂ Systemberatung – Wo siehst du dich? Von SAP S/4HANA über die SAP BTP bis zu SaaS, Dolibarr und n8n, übergreifend KI, Governance und DevOps.](./ecosystem.svg)](./ecosystem.svg)
 
 ## Welche Verbindung würdest du bauen?
 
@@ -9,7 +9,7 @@ Wir sind HO₂ Systemberatung aus Hamburg. Wir verbinden SAP-Systeme mit der Wel
 <details>
 <summary>🟠 <b>Integration Suite:</b> Ich verbinde die Systeme.</summary>
 
-SuccessFactors meldet den Neuzugang. Wie kommt die Nachricht zuverlässig zu Identity Management, IT-Ticketsystem und ERP? Und was passiert, wenn eines davon gerade nicht antwortet?
+SuccessFactors meldet den Neuzugang. Wie kommt die Nachricht zuverlässig zu Identity Management, IT-Ticketsystem und ERP? Und was passiert, wenn eines davon gerade nicht antwortet? Queue, Retry oder gleich eventbasiert mit Advanced Event Mesh?
 
 </details>
 
