@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="973" viewBox="0 0 1280 973" role="img" aria-labelledby="title desc">
+<title id="title">HO₂ · Wo siehst du dich?</title><desc id="desc">SAP S/4HANA und Partner sind über SAP BTP mit Cloud-Diensten, Open Source und Automatisierung verbunden. Innerhalb der BTP tauschen Integration Suite, Apps &amp; Services und Digital Workplace Daten aus. KI, Governance und DevOps gelten übergreifend für die gesamte Landschaft.</desc>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#ffffff"/></pattern></defs>
+<rect width="1280" height="973" rx="26" fill="#ffffff"/><rect width="1280" height="973" rx="26" fill="url(#grid)"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="71" fill="#00766f" font-size="44" font-weight="700" letter-spacing="0">HO₂</text>
+<text x="145" y="66" fill="#112644" font-size="18" font-weight="700" letter-spacing="2">SYSTEMBERATUNG</text>
+<text x="690" y="76" fill="#112644" font-size="56" font-weight="700" letter-spacing="-2">Wo siehst du dich?</text>
+<text x="36" y="146" fill="#1259a4" font-size="17" font-weight="700" letter-spacing="1">01   /   ERP &amp; PARTNER</text>
+<text x="360" y="146" fill="#00766f" font-size="17" font-weight="700" letter-spacing="1">02   /   SAP BUSINESS TECHNOLOGY PLATFORM</text>
+<text x="925" y="146" fill="#6443ab" font-size="17" font-weight="700" letter-spacing="1">03   /   ÖKOSYSTEM</text>
+<rect x="348" y="171" width="508" height="608" rx="22" fill="#ecfbf8" stroke="#13968b" stroke-width="1.5"/>
+<text x="373" y="220" fill="#00766f" font-size="32" font-weight="700" letter-spacing="0">SAP BTP</text>
+<path d="M316 275V688M316 410H378" fill="none" stroke="#1259a4" stroke-width="3" stroke-linejoin="round"/>
+<path d="M285 275H316" fill="none" stroke="#1259a4" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="285" cy="275" r="6" fill="#ffffff" stroke="#1259a4" stroke-width="3"/>
+<path d="M285 489H316" fill="none" stroke="#1259a4" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="285" cy="489" r="6" fill="#ffffff" stroke="#1259a4" stroke-width="3"/>
+<path d="M285 688H316" fill="none" stroke="#1259a4" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="285" cy="688" r="6" fill="#ffffff" stroke="#1259a4" stroke-width="3"/>
+<path d="M890 252V723M890 410H826" fill="none" stroke="#6443ab" stroke-width="3" stroke-linejoin="round"/>
+<path d="M925 252H890" fill="none" stroke="#6443ab" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="925" cy="252" r="6" fill="#ffffff" stroke="#6443ab" stroke-width="3"/>
+<path d="M925 425H890" fill="none" stroke="#6443ab" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="925" cy="425" r="6" fill="#ffffff" stroke="#6443ab" stroke-width="3"/>
+<path d="M925 586H890" fill="none" stroke="#6443ab" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="925" cy="586" r="6" fill="#ffffff" stroke="#6443ab" stroke-width="3"/>
+<path d="M925 723H890" fill="none" stroke="#6443ab" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="925" cy="723" r="6" fill="#ffffff" stroke="#6443ab" stroke-width="3"/>
+<path d="M378 320V680" fill="none" stroke="#00766f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M378 320H410" fill="none" stroke="#00766f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="410" cy="320" r="6" fill="#ffffff" stroke="#00766f" stroke-width="3"/>
+<path d="M378 500H410" fill="none" stroke="#00766f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="410" cy="500" r="6" fill="#ffffff" stroke="#00766f" stroke-width="3"/>
+<path d="M378 680H410" fill="none" stroke="#00766f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="410" cy="680" r="6" fill="#ffffff" stroke="#00766f" stroke-width="3"/>
+<path d="M826 320V680" fill="none" stroke="#00766f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M826 320H794" fill="none" stroke="#00766f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="794" cy="320" r="6" fill="#ffffff" stroke="#00766f" stroke-width="3"/>
+<path d="M826 500H794" fill="none" stroke="#00766f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="794" cy="500" r="6" fill="#ffffff" stroke="#00766f" stroke-width="3"/>
+<path d="M826 680H794" fill="none" stroke="#00766f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="794" cy="680" r="6" fill="#ffffff" stroke="#00766f" stroke-width="3"/>
+<circle cx="348" cy="410" r="6" fill="#ffffff" stroke="#1259a4" stroke-width="3"/>
+<circle cx="856" cy="410" r="6" fill="#ffffff" stroke="#6443ab" stroke-width="3"/>
+<path d="M316 590H378" fill="none" stroke="#1259a4" stroke-width="3"/>
+<circle cx="348" cy="590" r="6" fill="#ffffff" stroke="#1259a4" stroke-width="3"/>
+<path d="M890 590H826" fill="none" stroke="#6443ab" stroke-width="3"/>
+<circle cx="856" cy="590" r="6" fill="#ffffff" stroke="#6443ab" stroke-width="3"/>
+<rect x="34" y="171" width="251" height="209" rx="16" fill="#f8faff" stroke="#cddbeb" stroke-width="1.5"/>
+<text x="52" y="207" fill="#1259a4" font-size="22" font-weight="700" letter-spacing="0">SAP S/4HANA</text>
+<text x="52" y="241" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">Finanzen</text>
+<text x="52" y="269" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">Einkauf &amp; Vertrieb</text>
+<text x="52" y="297" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">Logistik</text>
+<text x="52" y="325" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">ABAP · CDS · RAP</text>
+<rect x="34" y="401" width="251" height="171" rx="16" fill="#f8faff" stroke="#cddbeb" stroke-width="1.5"/>
+<text x="52" y="437" fill="#1259a4" font-size="20" font-weight="700" letter-spacing="0">Bestandssysteme</text>
+<text x="52" y="471" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">SAP ECC</text>
+<text x="52" y="499" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">IDoc · BAPI · RFC</text>
+<text x="52" y="527" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">SAP PI/PO</text>
+<rect x="34" y="593" width="251" height="186" rx="16" fill="#f8faff" stroke="#cddbeb" stroke-width="1.5"/>
+<text x="52" y="629" fill="#1259a4" font-size="22" font-weight="700" letter-spacing="0">B2B &amp; EDI</text>
+<text x="52" y="663" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">Kunden</text>
+<text x="52" y="691" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">Lieferanten</text>
+<text x="52" y="719" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">Logistikpartner</text>
+<text x="52" y="747" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">EDIFACT · AS2</text>
+<rect x="410" y="250" width="384" height="140" rx="16" fill="#ffffff" stroke="#b6ddd9" stroke-width="1.5"/>
+<rect x="426" y="265" width="42" height="32" rx="8" fill="#b44409"/>
+<text x="436" y="288" fill="#ffffff" font-size="18" font-weight="700">01</text>
+<text x="482" y="289" fill="#b44409" font-size="23" font-weight="700">Integration Suite</text>
+<text x="428" y="325" fill="#112644" font-size="19" font-weight="400">Cloud Integration / iFlows</text>
+<text x="428" y="350" fill="#112644" font-size="19" font-weight="400">API Management / APIM</text>
+<text x="428" y="375" fill="#112644" font-size="19" font-weight="400">Advanced Event Mesh</text>
+<g transform="translate(738 262)" fill="none" stroke="#b44409" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="6"/><circle cx="6" cy="8" r="4"/><circle cx="34" cy="8" r="4"/><circle cx="6" cy="32" r="4"/><circle cx="34" cy="32" r="4"/><path d="M9 10.500l6 5.500M31 10.500l-6 5.500M9 29.500l6-5.500M31 29.500l-6-5.500"/></g>
+<rect x="410" y="430" width="384" height="140" rx="16" fill="#ffffff" stroke="#b6ddd9" stroke-width="1.5"/>
+<rect x="426" y="445" width="42" height="32" rx="8" fill="#00766f"/>
+<text x="436" y="468" fill="#ffffff" font-size="18" font-weight="700">02</text>
+<text x="482" y="469" fill="#00766f" font-size="23" font-weight="700">Apps &amp; Services</text>
+<text x="428" y="505" fill="#112644" font-size="19" font-weight="400">SAP CAP / Node.js · Java</text>
+<text x="428" y="530" fill="#112644" font-size="19" font-weight="400">Cloud Foundry</text>
+<text x="428" y="555" fill="#112644" font-size="19" font-weight="400">SAP HANA Cloud</text>
+<g transform="translate(738 442)" fill="none" stroke="#00766f" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="13" height="13" rx="3"/><rect x="22" y="5" width="13" height="13" rx="3"/><rect x="5" y="22" width="13" height="13" rx="3"/><path d="M28.500 22v13M22 28.500h13"/></g>
+<rect x="410" y="610" width="384" height="140" rx="16" fill="#ffffff" stroke="#b6ddd9" stroke-width="1.5"/>
+<rect x="426" y="625" width="42" height="32" rx="8" fill="#1259a4"/>
+<text x="436" y="648" fill="#ffffff" font-size="18" font-weight="700">03</text>
+<text x="482" y="649" fill="#1259a4" font-size="23" font-weight="700">Digital Workplace</text>
+<text x="428" y="685" fill="#112644" font-size="19" font-weight="400">SAP Build Work Zone</text>
+<text x="428" y="710" fill="#112644" font-size="19" font-weight="400">SAPUI5 · Fiori</text>
+<text x="428" y="735" fill="#112644" font-size="19" font-weight="400">Build Process Automation</text>
+<g transform="translate(738 622)" fill="none" stroke="#1259a4" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="34" height="23" rx="3"/><path d="M14 36h12M20 29v7"/><circle cx="20" cy="14" r="3.500"/><path d="M13 24c1-4 4-5 7-5s6 1 7 5"/></g>
+<rect x="925" y="171" width="321" height="176" rx="16" fill="#f8faff" stroke="#cddbeb" stroke-width="1.5"/>
+<text x="943" y="207" fill="#6443ab" font-size="22" font-weight="700" letter-spacing="0">SAP Cloud</text>
+<text x="943" y="241" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">SAP SuccessFactors · Concur</text>
+<text x="943" y="269" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">SAP Ariba · SAP Fieldglass</text>
+<text x="943" y="297" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">SAP Signavio · SAP LeanIX</text>
+<rect x="925" y="362" width="321" height="146" rx="16" fill="#f8faff" stroke="#cddbeb" stroke-width="1.5"/>
+<text x="943" y="398" fill="#6443ab" font-size="22" font-weight="700" letter-spacing="0">Enterprise SaaS</text>
+<text x="943" y="432" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">Salesforce · ServiceNow</text>
+<text x="943" y="460" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">Workday · Dynamics 365</text>
+<text x="943" y="488" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">Microsoft 365 · Jira</text>
+<rect x="925" y="523" width="321" height="131" rx="16" fill="#f8faff" stroke="#cddbeb" stroke-width="1.5"/>
+<text x="943" y="559" fill="#6443ab" font-size="22" font-weight="700" letter-spacing="0">Open Source</text>
+<text x="943" y="593" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">Dolibarr</text>
+<text x="943" y="621" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">Nextcloud · Apache Kafka</text>
+<rect x="925" y="669" width="321" height="110" rx="16" fill="#f8faff" stroke="#cddbeb" stroke-width="1.5"/>
+<text x="943" y="705" fill="#b44409" font-size="22" font-weight="700" letter-spacing="0">Automatisierung</text>
+<text x="943" y="739" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">n8n · Power Automate</text>
+<text x="943" y="767" fill="#112644" font-size="19" font-weight="400" letter-spacing="0">Webhooks</text>
+<g transform="translate(231 181)" fill="none" stroke="#1259a4" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="20" cy="8" rx="14" ry="5"/><path d="M6 8v24c0 2.800 6.300 5 14 5s14-2.200 14-5V8M6 16c0 2.800 6.300 5 14 5s14-2.200 14-5M6 24c0 2.800 6.300 5 14 5s14-2.200 14-5"/></g>
+<g transform="translate(231 411)" fill="none" stroke="#1259a4" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="30" height="13" rx="3"/><rect x="5" y="22" width="30" height="13" rx="3"/><path d="M11 11.500h.1M17 11.500h.1M11 28.500h.1M17 28.500h.1M24 11.500h6M24 28.500h6"/></g>
+<g transform="translate(231 603)" fill="none" stroke="#1259a4" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h28M25 6l7 7-7 7M36 28H8M15 21l-7 7 7 7"/></g>
+<g transform="translate(1192 181)" fill="none" stroke="#6443ab" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M11 32h19a7.500 7.500 0 0 0 1-14.900A11 11 0 0 0 10 16.500 8 8 0 0 0 11 32z"/></g>
+<g transform="translate(1192 372)" fill="none" stroke="#6443ab" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="5" width="25" height="20" rx="3"/><path d="M11 11h25M11 15H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h21a2 2 0 0 0 2-2v-8"/></g>
+<g transform="translate(1192 533)" fill="none" stroke="#6443ab" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="4"/><circle cx="30" cy="8" r="4"/><circle cx="20" cy="33" r="4"/><path d="M10 12v2c0 8 10 5 10 15M30 12v2c0 8-10 5-10 15"/></g>
+<g transform="translate(1192 679)" fill="none" stroke="#b44409" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3L8 23h10l-2 14 16-21H22z"/></g>
+<path d="M160 779V807" fill="none" stroke="#112644" stroke-width="2.5" stroke-dasharray="5 5"/>
+<path d="M602 779V807" fill="none" stroke="#112644" stroke-width="2.5" stroke-dasharray="5 5"/>
+<path d="M1085 779V807" fill="none" stroke="#112644" stroke-width="2.5" stroke-dasharray="5 5"/>
+<rect x="34" y="807" width="1212" height="141" rx="18" fill="#f3f5fa" stroke="#112644" stroke-width="1.5"/>
+<g transform="translate(56 815)" fill="none" stroke="#112644" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 4c2 9 4 11 13 13-9 2-11 4-13 13-2-9-4-11-13-13 9-2 11-4 13-13zM32 2v8M28 6h8"/></g>
+<g transform="translate(56 860)" fill="none" stroke="#112644" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 3l14 5v10c0 9-6 16-14 19C12 34 6 27 6 18V8zM13 19l5 5 9-10"/></g>
+<text x="108" y="840" fill="#112644" font-size="22" font-weight="700">KI</text>
+<text x="280" y="840" fill="#112644" font-size="19" font-weight="400">SAP Business AI · Joule · AI Agents · MCP · Generative AI Hub</text>
+<path d="M108 855H1224" stroke="#cddbeb" stroke-width="1.5"/>
+<text x="108" y="885" fill="#112644" font-size="22" font-weight="700">Governance</text>
+<text x="280" y="885" fill="#112644" font-size="19" font-weight="400">Identity &amp; Access · API-Richtlinien · Monitoring · DSGVO · EU AI Act</text>
+<path d="M108 900H1224" stroke="#cddbeb" stroke-width="1.5"/>
+<g transform="translate(56 905)" fill="none" stroke="#112644" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20C16 14 13 12 10 12a8 8 0 0 0 0 16c3 0 6-2 10-8s7-8 10-8a8 8 0 0 1 0 16c-3 0-6-2-10-8z"/></g>
+<text x="108" y="930" fill="#112644" font-size="22" font-weight="700">DevOps</text>
+<text x="280" y="930" fill="#112644" font-size="19" font-weight="400">CI/CD · Git · GitHub Actions · SAP Cloud Transport Management</text>
+<style>@media (prefers-reduced-motion: reduce){.packets{display:none}}</style>
+<g class="packets">
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M285 275H316V410H378V320H410" rotate="auto" dur="2.33s" begin="-0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="2.33s" begin="-0.0s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M285 275H316V410H378V320H410" rotate="auto" dur="2.33s" begin="-1.165s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="2.33s" begin="-1.165s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M285 688H316V410H378V680H410" rotate="auto" dur="4.49s" begin="-0.584s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="4.49s" begin="-0.584s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M285 688H316V410H378V680H410" rotate="auto" dur="4.49s" begin="-2.829s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="4.49s" begin="-2.829s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M410 500H378V410H316V489H285" rotate="auto" dur="1.96s" begin="-0.51s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.96s" begin="-0.51s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M410 500H378V410H316V489H285" rotate="auto" dur="1.96s" begin="-1.49s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.96s" begin="-1.49s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M794 320H826V410H890V252H925" rotate="auto" dur="2.53s" begin="-0.987s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="2.53s" begin="-0.987s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M794 320H826V410H890V252H925" rotate="auto" dur="2.53s" begin="-2.252s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="2.53s" begin="-2.252s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M925 425H890V410H826V500H794" rotate="auto" dur="1.57s" begin="-0.031s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.57s" begin="-0.031s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M925 425H890V410H826V500H794" rotate="auto" dur="1.57s" begin="-0.816s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.57s" begin="-0.816s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M794 500H826V410H890V586H925" rotate="auto" dur="2.65s" begin="-0.398s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="2.65s" begin="-0.398s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M794 500H826V410H890V586H925" rotate="auto" dur="2.65s" begin="-1.722s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="2.65s" begin="-1.722s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M925 723H890V410H826V680H794" rotate="auto" dur="4.76s" begin="-1.333s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="4.76s" begin="-1.333s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M925 723H890V410H826V680H794" rotate="auto" dur="4.76s" begin="-3.713s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="4.76s" begin="-3.713s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M410 320H378V500H410" rotate="auto" dur="1.63s" begin="-0.668s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.63s" begin="-0.668s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M410 320H378V500H410" rotate="auto" dur="1.63s" begin="-1.483s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.63s" begin="-1.483s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M410 680H378V500H410" rotate="auto" dur="1.63s" begin="-0.065s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.63s" begin="-0.065s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M410 680H378V500H410" rotate="auto" dur="1.63s" begin="-0.88s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.63s" begin="-0.88s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M794 500H826V320H794" rotate="auto" dur="1.63s" begin="-0.277s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.63s" begin="-0.277s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M794 500H826V320H794" rotate="auto" dur="1.63s" begin="-1.092s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.63s" begin="-1.092s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M794 500H826V680H794" rotate="auto" dur="1.63s" begin="-0.489s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.63s" begin="-0.489s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M794 500H826V680H794" rotate="auto" dur="1.63s" begin="-1.304s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.63s" begin="-1.304s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M410 500H378V590H316V489H285" rotate="auto" dur="1.9s" begin="-0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.9s" begin="-0.3s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M410 500H378V590H316V489H285" rotate="auto" dur="1.9s" begin="-1.25s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.9s" begin="-1.25s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M285 688H316V590H378V680H410" rotate="auto" dur="1.7s" begin="-0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.7s" begin="-0.9s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M285 688H316V590H378V680H410" rotate="auto" dur="1.7s" begin="-1.75s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.7s" begin="-1.75s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M925 586H890V590H826V500H794" rotate="auto" dur="1.5s" begin="-0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.5s" begin="-0.6s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#ef6000" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#ef6000" stroke="white" stroke-width="2"/><animateMotion path="M925 586H890V590H826V500H794" rotate="auto" dur="1.5s" begin="-1.35s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="1.5s" begin="-1.35s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M794 680H826V590H890V723H925" rotate="auto" dur="2.0s" begin="-1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="2.0s" begin="-1.4s" repeatCount="indefinite"/></g>
+<g><circle r="10" fill="#008a83" opacity=".18"/><rect x="-7" y="-5" width="14" height="10" rx="3" fill="#008a83" stroke="white" stroke-width="2"/><animateMotion path="M794 680H826V590H890V723H925" rotate="auto" dur="2.0s" begin="-2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.045;.87;.94;1" dur="2.0s" begin="-2.4s" repeatCount="indefinite"/></g>
+</g></g></svg>
